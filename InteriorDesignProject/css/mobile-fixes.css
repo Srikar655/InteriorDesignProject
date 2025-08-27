@@ -1,0 +1,173 @@
+/* Mobile-specific fixes for navigation */
+@media (max-width: 991px) {
+    /* Force hide navigation links on mobile */
+    .nav-links {
+        display: none !important;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: rgba(0, 0, 0, 0.95);
+        backdrop-filter: blur(5px);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        list-style: none;
+        transition: right 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+        z-index: 1000;
+    }
+    
+    .nav-links.active {
+        display: flex !important;
+        right: 0;
+    }
+    
+    .nav-links li {
+        margin: 25px 0;
+        transform: translateY(20px);
+        opacity: 0;
+        transition: transform 0.4s ease, opacity 0.4s ease;
+    }
+    
+    .nav-links.active li {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    
+    /* Staggered animation for menu items */
+    .nav-links.active li:nth-child(1) { transition-delay: 0.2s; }
+    .nav-links.active li:nth-child(2) { transition-delay: 0.25s; }
+    .nav-links.active li:nth-child(3) { transition-delay: 0.3s; }
+    .nav-links.active li:nth-child(4) { transition-delay: 0.35s; }
+    .nav-links.active li:nth-child(5) { transition-delay: 0.4s; }
+    
+    .nav-links a {
+        text-decoration: none;
+        color: var(--text-primary);
+        font-weight: 500;
+        font-size: 1.8rem;
+        transition: color 0.3s;
+    }
+    
+    .nav-links a:hover,
+    .nav-links a.active {
+        color: var(--accent);
+    }
+    
+    /* Ensure hamburger menu is visible */
+    .menu-toggle {
+        display: block !important;
+        height: 44px;
+        width: 44px;
+        z-index: 1001;
+        cursor: pointer;
+        background: none;
+        border: none;
+        padding: 10px;
+    }
+    
+    /* Hide WhatsApp button in header on mobile */
+    .whatsapp-btn {
+        display: none !important;
+    }
+    
+    /* Improve header background for mobile */
+    header {
+        background-color: rgba(0, 0, 0, 0.95) !important;
+    }
+    
+    /* Better mobile button spacing */
+    .cta-btn {
+        padding: 16px 24px;
+        margin: 10px 0;
+        width: auto;
+        min-width: 200px;
+        text-align: center;
+    }
+    
+    /* Mobile portfolio filters */
+    .portfolio-filters {
+        padding: 0 10px;
+        gap: 10px;
+    }
+    
+    .filter-btn {
+        padding: 12px 16px;
+        font-size: 0.85rem;
+        min-width: 80px;
+    }
+    
+    /* Mobile form improvements */
+    .form-group input,
+    .form-group textarea {
+        padding: 16px;
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+    
+    /* Mobile hero adjustments */
+    .hero-content {
+        padding: 0 20px;
+        text-align: center;
+    }
+    
+    .hero h1 {
+        font-size: clamp(1.8rem, 6vw, 2.5rem);
+        line-height: 1.2;
+        margin-bottom: 15px;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+        margin-bottom: 25px;
+        line-height: 1.5;
+    }
+    
+    /* Mobile section padding */
+    section {
+        padding: 60px 0;
+    }
+    
+    /* Mobile container padding */
+    .container {
+        padding: 0 15px;
+    }
+    
+    /* Mobile service cards */
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .service-card {
+        padding: 20px;
+    }
+    
+    /* Mobile portfolio grid */
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .portfolio-item {
+        height: 250px;
+    }
+    
+    /* Mobile process grid */
+    .process-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    /* Mobile footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+}
+

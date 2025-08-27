@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaCasa | The Architecture of Experience</title>
+    <meta name="description" content="NovaCasa - Professional interior design services creating visionary spaces that inspire and delight. Transform your home with our expert design team.">
+    <meta name="keywords" content="interior design, home design, architecture, modern design, luxury interiors">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Swiper.js -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"/>
+    
+    <!-- AOS (Animate on Scroll) -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- GLightbox (for portfolio popups) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Mobile Fixes -->
+    <link rel="stylesheet" href="css/mobile-fixes.css">
+</head>
+<body>
+
+    <div id="preloader"><div class="logo-text">NovaCasa</div></div>
+
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo"><div class="logo-text">NovaCasa</div></a>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Connect</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="swiper swiper-hero">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" style="background-image: url('assets/images/modern-living-room-1.jpg');">
+                        <div class="hero-content">
+                            <h1>Transforming Spaces, Elevating Lives</h1>
+                            <p>Experience the perfect blend of luxury, functionality, and timeless design with NovaCasa's expert interior design services.</p>
+                            <a href="#contact" class="cta-btn">Start Your Journey</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" style="background-image: url('assets/images/modern-living-room-2.jpg');">
+                        <div class="hero-content">
+                            <h1>Where Vision Meets Reality</h1>
+                            <p>From concept to completion, we craft bespoke interiors that reflect your personality and enhance your lifestyle.</p>
+                            <a href="#portfolio" class="cta-btn">View Our Work</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" style="background-image: url('assets/images/luxury-interior-3.jpg');">
+                        <div class="hero-content">
+                            <h1>Luxury Redefined</h1>
+                            <p>Discover how thoughtful design can transform any space into a sanctuary of comfort and sophistication.</p>
+                            <a href="#services" class="cta-btn">Our Services</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </section>
+
+        <section id="services">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Our Services</h2>
+                    <p>Comprehensive interior design solutions tailored to your unique vision and lifestyle needs.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card" data-aos="fade-up">
+                        <div class="service-icon"><i class="fas fa-home"></i></div>
+                        <div class="service-content">
+                            <h3>Residential Design</h3>
+                            <p>Transform your home into a personalized sanctuary with our comprehensive residential design services, from single rooms to complete home makeovers.</p>
+                        </div>
+                    </div>
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="service-icon"><i class="fas fa-building"></i></div>
+                        <div class="service-content">
+                            <h3>Commercial Spaces</h3>
+                            <p>Create inspiring work environments that boost productivity and reflect your brand identity with our commercial interior design expertise.</p>
+                        </div>
+                    </div>
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="service-icon"><i class="fas fa-palette"></i></div>
+                        <div class="service-content">
+                            <h3>Color Consultation</h3>
+                            <p>Discover the perfect color palette that enhances your space's mood and atmosphere with our professional color consultation services.</p>
+                        </div>
+                    </div>
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="service-icon"><i class="fas fa-couch"></i></div>
+                        <div class="service-content">
+                            <h3>Furniture Selection</h3>
+                            <p>Curate the perfect furniture pieces that combine style, comfort, and functionality to complete your interior design vision.</p>
+                        </div>
+                    </div>
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="service-icon"><i class="fas fa-lightbulb"></i></div>
+                        <div class="service-content">
+                            <h3>Lighting Design</h3>
+                            <p>Illuminate your space with carefully planned lighting solutions that create ambiance and highlight your interior's best features.</p>
+                        </div>
+                    </div>
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="service-icon"><i class="fas fa-cube"></i></div>
+                        <div class="service-content">
+                            <h3>3D Visualization</h3>
+                            <p>See your design come to life before implementation with our cutting-edge 3D rendering and visualization services.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image" data-aos="fade-right">
+                        <img src="assets/images/modern-architecture-5.jpg" alt="Modern architectural design showcase">
+                    </div>
+                    <div class="about-content" data-aos="fade-left">
+                        <div class="section-title">
+                            <h2>About NovaCasa</h2>
+                            <p>Crafting exceptional interiors for over a decade</p>
+                        </div>
+                        <h3>Where Passion Meets Expertise</h3>
+                        <p>At NovaCasa, we believe that great design has the power to transform not just spaces, but lives. Founded in 2014, our team of passionate designers has been creating stunning interiors that perfectly balance aesthetics, functionality, and personal style.</p>
+                        <p>Our approach is collaborative and client-focused. We take the time to understand your vision, lifestyle, and needs, then translate them into spaces that truly reflect who you are. From contemporary minimalism to classic elegance, we have the expertise to bring any design vision to life.</p>
+                        <p>With over 500 successful projects and countless satisfied clients, NovaCasa has established itself as a trusted name in the interior design industry. We're not just designers; we're dream makers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Our Portfolio</h2>
+                    <p>Explore our collection of stunning interior transformations across various styles and spaces.</p>
+                </div>
+                <div class="portfolio-filters" data-aos="fade-up">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="residential">Residential</button>
+                    <button class="filter-btn" data-filter="commercial">Commercial</button>
+                    <button class="filter-btn" data-filter="luxury">Luxury</button>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-category="residential" data-aos="fade-up">
+                        <img src="assets/images/modern-living-room-1.jpg" alt="Modern residential living room design">
+                        <div class="portfolio-overlay">
+                            <h3>Modern Living Room</h3>
+                            <p>Residential</p>
+                            <div class="icon"><i class="fas fa-search-plus"></i></div>
+                        </div>
+                        <a href="assets/images/modern-living-room-1.jpg" class="glightbox" data-gallery="portfolio"></a>
+                    </div>
+                    <div class="portfolio-item" data-category="residential" data-aos="fade-up" data-aos-delay="100">
+                        <img src="assets/images/modern-living-room-2.jpg" alt="Contemporary residential interior">
+                        <div class="portfolio-overlay">
+                            <h3>Contemporary Home</h3>
+                            <p>Residential</p>
+                            <div class="icon"><i class="fas fa-search-plus"></i></div>
+                        </div>
+                        <a href="assets/images/modern-living-room-2.jpg" class="glightbox" data-gallery="portfolio"></a>
+                    </div>
+                    <div class="portfolio-item" data-category="luxury" data-aos="fade-up" data-aos-delay="200">
+                        <img src="assets/images/luxury-interior-3.jpg" alt="Luxury interior design project">
+                        <div class="portfolio-overlay">
+                            <h3>Luxury Suite</h3>
+                            <p>Luxury</p>
+                            <div class="icon"><i class="fas fa-search-plus"></i></div>
+                        </div>
+                        <a href="assets/images/luxury-interior-3.jpg" class="glightbox" data-gallery="portfolio"></a>
+                    </div>
+                    <div class="portfolio-item" data-category="commercial" data-aos="fade-up" data-aos-delay="300">
+                        <img src="assets/images/modern-architecture-4.jpg" alt="Modern commercial space design">
+                        <div class="portfolio-overlay">
+                            <h3>Corporate Office</h3>
+                            <p>Commercial</p>
+                            <div class="icon"><i class="fas fa-search-plus"></i></div>
+                        </div>
+                        <a href="assets/images/modern-architecture-4.jpg" class="glightbox" data-gallery="portfolio"></a>
+                    </div>
+                    <div class="portfolio-item" data-category="commercial" data-aos="fade-up" data-aos-delay="400">
+                        <img src="assets/images/modern-architecture-6.jpg" alt="Modern commercial architecture">
+                        <div class="portfolio-overlay">
+                            <h3>Business Center</h3>
+                            <p>Commercial</p>
+                            <div class="icon"><i class="fas fa-search-plus"></i></div>
+                        </div>
+                        <a href="assets/images/modern-architecture-6.jpg" class="glightbox" data-gallery="portfolio"></a>
+                    </div>
+                    <div class="portfolio-item" data-category="residential" data-aos="fade-up" data-aos-delay="500">
+                        <img src="assets/images/home-decor-7.jpg" alt="Home decor and styling project">
+                        <div class="portfolio-overlay">
+                            <h3>Home Styling</h3>
+                            <p>Residential</p>
+                            <div class="icon"><i class="fas fa-search-plus"></i></div>
+                        </div>
+                        <a href="assets/images/home-decor-7.jpg" class="glightbox" data-gallery="portfolio"></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="process">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Our Design Process</h2>
+                    <p>A streamlined journey from vision to reality, ensuring excellence at every step.</p>
+                </div>
+                <div class="process-grid">
+                    <div class="process-step" data-aos="fade-up">
+                        <div class="process-icon"><i class="fas fa-comments"></i></div>
+                        <h3>01. Consultation</h3>
+                        <p>We start by listening. Understanding your vision, needs, and budget is our first priority.</p>
+                    </div>
+                    <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                        <div class="process-icon"><i class="fas fa-pencil-ruler"></i></div>
+                        <h3>02. Design & Concept</h3>
+                        <p>Our team creates detailed mood boards, 3D renderings, and floor plans to visualize the space.</p>
+                    </div>
+                    <div class="process-step" data-aos="fade-up" data-aos-delay="200">
+                        <div class="process-icon"><i class="fas fa-cogs"></i></div>
+                        <h3>03. Execution</h3>
+                        <p>We manage all aspects of the project, from sourcing materials to coordinating with contractors.</p>
+                    </div>
+                    <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+                        <div class="process-icon"><i class="fas fa-handshake"></i></div>
+                        <h3>04. Final Handover</h3>
+                        <p>We conduct a final walkthrough to ensure every detail is perfect before handing over your new space.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>What Our Clients Say</h2>
+                    <p>Their satisfaction is our greatest achievement.</p>
+                </div>
+                <div class="testimonials-slider-container" data-aos="fade-up">
+                    <div class="swiper swiper-testimonials">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="testimonial">
+                                    <p class="testimonial-text">NovaCasa completely transformed our home! Their attention to detail and creative solutions exceeded our expectations. The team was professional and delivered on time and within budget.</p>
+                                    <p class="testimonial-author">- Sarah & Tom Johnson</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="testimonial">
+                                    <p class="testimonial-text">Working with NovaCasa on our new office was a fantastic experience. They perfectly captured our brand identity and created a space that our team loves. Productivity has visibly improved!</p>
+                                    <p class="testimonial-author">- Mark Davis, CEO of Innovate Co.</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="testimonial">
+                                    <p class="testimonial-text">From the initial concept to the final styling, every step was handled with incredible professionalism and creativity. I couldn't be happier with my beautiful new living room. Highly recommended!</p>
+                                    <p class="testimonial-author">- Emily White</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Get In Touch</h2>
+                    <p>Have a project in mind? Let's talk about how we can bring your vision to life.</p>
+                </div>
+                <form action="#" class="contact-form" data-aos="fade-up" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Tell us about your project..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn cta-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>NovaCasa</h3>
+                    <p>Creating visionary interior spaces that inspire and delight. We are committed to design excellence and creating homes that are as unique as the people who live in them.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <a href="#hero">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#about">About Us</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Design Avenue, Creative City</p>
+                    <p><i class="fas fa-phone"></i> +1 234 567 8900</p>
+                    <p><i class="fas fa-envelope"></i> info@novacasa.com</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Follow Us</h3>
+                    <p>Stay updated with our latest projects and design inspirations.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 NovaCasa. All Rights Reserved. Designed with passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/1234567890" class="whatsapp-flt" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- External Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
+
